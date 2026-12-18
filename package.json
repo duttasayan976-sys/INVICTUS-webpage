@@ -1,0 +1,16 @@
+{
+  "name": "invictus-website",
+  "version": "1.0.0",
+  "description": "INVICTUS — Official Team Portal Website showcasing Team Members, Team's Motto, Team's Vision, Team's Mission, and Team's Mindset.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node tests/verify.mjs"
+  },
+  "keywords": [
+    "invictus",
+    "team-portal",
+    "responsive-web"
+  ],
+  "license": "MIT"
+}

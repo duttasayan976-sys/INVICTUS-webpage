@@ -1,0 +1,13 @@
+Command exited with code 0.
+
+Command output:
+
+
+    Directory: C:\Users\Sayan Dutta\.gemini\antigravity\scratch\invictus-website\assets
+
+
+Mode                 LastWriteTime         Length Name                                                                 
+----                 -------------         ------ ----                                                                 
+-a----        18-12-2026     18:09         121936 invictus-logo.jpg                                                    
+
+

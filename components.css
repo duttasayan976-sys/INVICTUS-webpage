@@ -1,0 +1,541 @@
+/* ==========================================================================
+   Reusable UI Components & Portal Cards
+   ========================================================================== */
+
+/* Buttons */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 11px 20px;
+  border-radius: var(--radius-sm);
+  font-size: 0.92rem;
+  font-weight: 700;
+  transition: transform var(--transition-fast), box-shadow var(--transition-fast), background-color var(--transition-fast), border-color var(--transition-fast);
+  white-space: nowrap;
+}
+
+.btn:active {
+  transform: translateY(1px) scale(0.99);
+}
+
+.btn--primary {
+  background: linear-gradient(135deg, var(--accent-gold), var(--accent-gold-light));
+  color: #0b1120;
+  box-shadow: 0 8px 20px rgba(245, 158, 11, 0.28);
+}
+
+.btn--primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 26px rgba(245, 158, 11, 0.36);
+}
+
+.btn--secondary {
+  background-color: var(--bg-surface-elevated);
+  color: var(--text-primary);
+  border: 1px solid var(--border-subtle);
+}
+
+.btn--secondary:hover {
+  border-color: var(--border-strong);
+  background-color: var(--accent-gold-soft);
+  transform: translateY(-2px);
+}
+
+.btn--ghost {
+  padding: 8px 14px;
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-sm);
+}
+
+.btn--ghost:hover {
+  color: var(--text-primary);
+  border-color: var(--border-strong);
+  background-color: var(--accent-gold-soft);
+}
+
+.icon-btn {
+  width: 40px;
+  height: 40px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-subtle);
+  background-color: var(--bg-surface);
+  color: var(--text-secondary);
+  transition: color var(--transition-fast), border-color var(--transition-fast), background-color var(--transition-fast), transform var(--transition-fast);
+}
+
+.icon-btn:hover {
+  color: var(--accent-gold-light);
+  border-color: var(--border-strong);
+  transform: translateY(-1px);
+}
+
+/* Mode Toggle Segmented Control */
+.view-mode-switch {
+  display: inline-flex;
+  padding: 4px;
+  border-radius: var(--radius-sm);
+  background-color: var(--bg-secondary);
+  border: 1px solid var(--border-subtle);
+  gap: 4px;
+}
+
+.view-mode-btn {
+  padding: 7px 14px;
+  border-radius: 6px;
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--text-muted);
+  transition: background-color var(--transition-fast), color var(--transition-fast);
+}
+
+.view-mode-btn.is-active {
+  background-color: var(--accent-gold);
+  color: #0b1120;
+}
+
+/* Portal Hub Selector Cards */
+.portal-card {
+  position: relative;
+  text-align: left;
+  padding: 18px 16px;
+  border-radius: var(--radius-md);
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  transition: transform var(--transition-base), border-color var(--transition-base), box-shadow var(--transition-base), background-color var(--transition-base);
+}
+
+.portal-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--border-strong);
+  box-shadow: var(--shadow-md);
+}
+
+.portal-card.is-active {
+  border-color: var(--accent-gold-light);
+  background: linear-gradient(165deg, var(--accent-gold-soft), var(--bg-surface));
+  box-shadow: var(--shadow-md), var(--shadow-glow);
+}
+
+.portal-card__top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.portal-card__icon {
+  width: 38px;
+  height: 38px;
+  border-radius: 10px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--accent-cobalt-soft);
+  color: var(--accent-cobalt-light);
+  font-size: 1.05rem;
+}
+
+.portal-card.is-active .portal-card__icon {
+  background-color: var(--accent-gold-soft);
+  color: var(--accent-gold-light);
+}
+
+.portal-card__num {
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  color: var(--text-muted);
+}
+
+.portal-card__title {
+  font-size: 0.98rem;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.portal-card__meta {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+/* Unified Portal Heading (Shared Exact Format Across All Portals) */
+.portal-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding-bottom: 22px;
+  margin-bottom: 26px;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.portal-header__title-group {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.portal-badge-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: var(--radius-md);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, var(--accent-gold-soft), var(--accent-cobalt-soft));
+  border: 1px solid var(--border-strong);
+  color: var(--accent-gold-light);
+  flex-shrink: 0;
+}
+
+.portal-heading {
+  font-family: var(--font-display);
+  font-size: clamp(1.5rem, 2.8vw, 2.15rem);
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  color: var(--text-primary);
+  line-height: 1.2;
+}
+
+.portal-subtitle {
+  font-size: 0.84rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent-gold-light);
+  margin-bottom: 3px;
+}
+
+.portal-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.filter-pill {
+  padding: 6px 13px;
+  border-radius: var(--radius-full);
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+  background-color: var(--bg-secondary);
+  border: 1px solid var(--border-subtle);
+  transition: all var(--transition-fast);
+}
+
+.filter-pill:hover,
+.filter-pill.is-active {
+  background-color: var(--accent-gold);
+  border-color: var(--accent-gold);
+  color: #0b1120;
+}
+
+/* Team Member Vertical Stacked List (One Below Another) */
+.member-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.member-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  padding: 15px 20px;
+  border-radius: var(--radius-md);
+  background-color: var(--bg-secondary);
+  border: 1px solid var(--border-subtle);
+  transition: transform var(--transition-fast), border-color var(--transition-fast), background-color var(--transition-fast);
+}
+
+.member-item:hover {
+  transform: translateX(6px);
+  border-color: var(--border-strong);
+  background-color: var(--bg-surface-elevated);
+}
+
+.member-item.is-hidden {
+  display: none;
+}
+
+.member-item__left {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.member-item__index {
+  width: 34px;
+  height: 34px;
+  border-radius: var(--radius-sm);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.88rem;
+  font-weight: 800;
+  background-color: var(--accent-cobalt-soft);
+  color: var(--accent-cobalt-light);
+  flex-shrink: 0;
+}
+
+.member-item--leader .member-item__index {
+  background: linear-gradient(135deg, var(--accent-gold), var(--accent-gold-light));
+  color: #0b1120;
+}
+
+.member-item__name {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.member-role-badge {
+  padding: 5px 12px;
+  border-radius: var(--radius-full);
+  font-size: 0.76rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.member-role-badge--captain {
+  background-color: var(--accent-gold-soft);
+  color: var(--accent-gold-light);
+  border: 1px solid var(--border-strong);
+}
+
+.member-role-badge--vice {
+  background-color: var(--accent-cobalt-soft);
+  color: var(--accent-cobalt-light);
+  border: 1px solid rgba(59, 130, 246, 0.35);
+}
+
+.member-role-badge--member {
+  background-color: rgba(148, 163, 184, 0.1);
+  color: var(--text-muted);
+}
+
+/* Motto Showcase Card */
+.motto-stage {
+  position: relative;
+  padding: 46px 28px;
+  border-radius: var(--radius-lg);
+  background: radial-gradient(circle at top center, var(--accent-gold-soft), transparent 70%),
+    var(--bg-secondary);
+  border: 1px solid var(--border-strong);
+  text-align: center;
+  overflow: hidden;
+}
+
+.motto-quote-mark {
+  font-family: var(--font-display);
+  font-size: 3rem;
+  line-height: 1;
+  color: var(--accent-gold);
+  opacity: 0.55;
+  margin-bottom: 6px;
+}
+
+.motto-text {
+  font-family: var(--font-display);
+  font-size: clamp(1.8rem, 4vw, 3rem);
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  color: var(--text-primary);
+  margin-bottom: 14px;
+}
+
+.motto-sub {
+  color: var(--text-muted);
+  font-size: 0.95rem;
+  max-width: 52ch;
+  margin: 0 auto 24px;
+}
+
+/* Vision & Mindset Prose Card */
+.prose-card {
+  padding: 30px;
+  border-radius: var(--radius-lg);
+  background-color: var(--bg-secondary);
+  border: 1px solid var(--border-subtle);
+  border-left: 4px solid var(--accent-gold);
+}
+
+.prose-card__text {
+  font-size: 1.08rem;
+  line-height: 1.85;
+  color: var(--text-secondary);
+}
+
+.pillar-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 22px;
+}
+
+.pillar-tag {
+  padding: 6px 14px;
+  border-radius: var(--radius-full);
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--accent-gold-light);
+}
+
+/* Mission Points Vertical List (One Point Below Another) */
+.mission-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.mission-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  padding: 18px 20px;
+  border-radius: var(--radius-md);
+  background-color: var(--bg-secondary);
+  border: 1px solid var(--border-subtle);
+  cursor: pointer;
+  transition: transform var(--transition-fast), border-color var(--transition-fast), background-color var(--transition-fast);
+}
+
+.mission-item:hover {
+  transform: translateX(6px);
+  border-color: var(--border-strong);
+  background-color: var(--bg-surface-elevated);
+}
+
+.mission-item.is-acknowledged {
+  border-color: var(--accent-emerald);
+  background: linear-gradient(90deg, rgba(16, 185, 129, 0.1), var(--bg-secondary));
+}
+
+.mission-item__num {
+  width: 34px;
+  height: 34px;
+  border-radius: var(--radius-sm);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 800;
+  font-size: 0.9rem;
+  background-color: var(--accent-gold-soft);
+  color: var(--accent-gold-light);
+  flex-shrink: 0;
+}
+
+.mission-item.is-acknowledged .mission-item__num {
+  background-color: var(--accent-emerald);
+  color: #06281e;
+}
+
+.mission-item__text {
+  font-size: 1.03rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  padding-top: 4px;
+}
+
+/* Portal Footer Navigation (Prev / Next Portal) */
+.portal-footer-nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 28px;
+  padding-top: 20px;
+  border-top: 1px solid var(--border-subtle);
+}
+
+/* Toast Notification */
+.toast {
+  position: fixed;
+  right: 24px;
+  bottom: 24px;
+  z-index: 2000;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 18px;
+  border-radius: var(--radius-sm);
+  background-color: var(--bg-surface-elevated);
+  border: 1px solid var(--border-strong);
+  box-shadow: var(--shadow-lg);
+  color: var(--text-primary);
+  font-size: 0.9rem;
+  font-weight: 600;
+  transform: translateY(18px);
+  opacity: 0;
+  pointer-events: none;
+  transition: transform var(--transition-base), opacity var(--transition-base);
+}
+
+.toast.is-visible {
+  transform: translateY(0);
+  opacity: 1;
+}
+
+/* Back to Top Floating Button */
+.back-to-top {
+  position: fixed;
+  right: 24px;
+  bottom: 78px;
+  z-index: 1500;
+  width: 44px;
+  height: 44px;
+  border-radius: var(--radius-full);
+  background: linear-gradient(135deg, var(--accent-gold), var(--accent-gold-light));
+  color: #0b1120;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: var(--shadow-md);
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(12px);
+  transition: opacity var(--transition-base), transform var(--transition-base), visibility var(--transition-base);
+}
+
+.back-to-top.is-visible {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+@media (max-width: 640px) {
+  .member-item {
+    padding: 13px 14px;
+    flex-wrap: wrap;
+  }
+
+  .portal-footer-nav .btn {
+    white-space: normal;
+    text-align: center;
+  }
+
+  .prose-card {
+    padding: 20px 18px;
+  }
+
+  .motto-stage {
+    padding: 34px 18px;
+  }
+}

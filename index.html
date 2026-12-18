@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="INVICTUS — Official Team Portal showcasing Team Member roster, Team's Motto, Team's Vision, Team's Mission, and Team's Mindset." />
+  <title>INVICTUS — Team Portal</title>
+  <link rel="icon" type="image/jpeg" href="assets/invictus-logo.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles/variables.css" />
+  <link rel="stylesheet" href="styles/base.css" />
+  <link rel="stylesheet" href="styles/layout.css" />
+  <link rel="stylesheet" href="styles/components.css" />
+  <link rel="stylesheet" href="styles/animations.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <!-- Ambient Layered Background -->
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="ambient-orb ambient-orb--gold"></div>
+    <div class="ambient-orb ambient-orb--cobalt"></div>
+    <div class="ambient-grid"></div>
+  </div>
+
+  <!-- Navigation Bar -->
+  <header class="navbar" id="navbar">
+    <div class="container navbar__inner">
+      <a href="#home" class="brand" aria-label="INVICTUS Home">
+        <img src="assets/invictus-logo.jpg" alt="INVICTUS Official Logo" class="brand__logo" width="42" height="42" />
+        <span class="brand__text">
+          <span class="brand__name">INVICTUS</span>
+          <span class="brand__tagline">Too Strong to Break</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#home" class="nav-link is-active" data-nav-target="home">Overview</a>
+        <a href="#team-members" class="nav-link" data-nav-target="team-members" data-portal-link="team-members">Team Members</a>
+        <a href="#team-motto" class="nav-link" data-nav-target="team-motto" data-portal-link="team-motto">Team's Motto</a>
+        <a href="#team-vision" class="nav-link" data-nav-target="team-vision" data-portal-link="team-vision">Team's Vision</a>
+        <a href="#team-mission" class="nav-link" data-nav-target="team-mission" data-portal-link="team-mission">Team's Mission</a>
+        <a href="#team-mindset" class="nav-link" data-nav-target="team-mindset" data-portal-link="team-mindset">Team's Mindset</a>
+      </nav>
+
+      <div class="navbar__actions">
+        <button
+          type="button"
+          class="icon-btn"
+          id="theme-toggle"
+          aria-label="Toggle color theme"
+          title="Switch Light / Dark theme"
+        >
+          <svg id="theme-icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg id="theme-icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:none;" aria-hidden="true">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+          </svg>
+        </button>
+
+        <a href="#portal-hub" class="btn btn--primary" id="nav-explore-btn">Explore Portals</a>
+
+        <button
+          type="button"
+          class="mobile-menu-btn"
+          id="mobile-menu-btn"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+        >
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <nav class="mobile-drawer" id="mobile-drawer" aria-label="Mobile navigation">
+    <a href="#home" class="nav-link" data-nav-target="home">Overview</a>
+    <a href="#team-members" class="nav-link" data-nav-target="team-members" data-portal-link="team-members">Team Members</a>
+    <a href="#team-motto" class="nav-link" data-nav-target="team-motto" data-portal-link="team-motto">Team's Motto</a>
+    <a href="#team-vision" class="nav-link" data-nav-target="team-vision" data-portal-link="team-vision">Team's Vision</a>
+    <a href="#team-mission" class="nav-link" data-nav-target="team-mission" data-portal-link="team-mission">Team's Mission</a>
+    <a href="#team-mindset" class="nav-link" data-nav-target="team-mindset" data-portal-link="team-mindset">Team's Mindset</a>
+    <a href="#portal-hub" class="btn btn--primary" id="mobile-explore-btn">Explore Portals</a>
+  </nav>
+
+  <!-- Main Content -->
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+      <div class="container hero__grid">
+        <div class="reveal is-visible">
+          <span class="hero__eyebrow">Official Team Identity Hub</span>
+          <h1 class="hero__title">
+            TEAM <span class="hero__title-accent">INVICTUS</span>
+          </h1>
+          <p class="hero__subtitle">
+            United by discipline, empathy, and continuous learning. Navigate our dedicated portals to meet the squad, explore our motto, and align with the vision, mission, and mindset that drive us forward.
+          </p>
+          <div class="hero__actions">
+            <a href="#portal-hub" class="btn btn--primary" id="hero-open-portals">
+              Open Portals
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14M13 5l7 7-7 7"></path>
+              </svg>
+            </a>
+            <a href="#team-members" class="btn btn--secondary" data-portal-link="team-members">
+              View Team Member Roster
+            </a>
+          </div>
+
+          <div class="hero__stats" aria-label="Team highlights">
+            <div>
+              <div class="stat-item__value">08</div>
+              <div class="stat-item__label">Team Members</div>
+            </div>
+            <div>
+              <div class="stat-item__value">05</div>
+              <div class="stat-item__label">Mission Pillars</div>
+            </div>
+            <div>
+              <div class="stat-item__value">01</div>
+              <div class="stat-item__label">Shared Mindset</div>
+            </div>
+          </div>
+        </div>
+
+        <aside class="hero__showcase reveal is-visible" aria-label="INVICTUS Quick Portal Card">
+          <div class="emblem-card">
+            <div class="emblem-card__header">
+              <span class="emblem-card__badge">INVICTUS Portal Access</span>
+              <span class="portal-card__num">EST. TEAM</span>
+            </div>
+            <img src="assets/invictus-logo.jpg" alt="INVICTUS Official Emblem" class="emblem-card__crest float-crest" width="128" height="128" />
+            <p class="emblem-card__quote">&ldquo;Too Strong to Break&rdquo;</p>
+            <p class="emblem-card__caption">Led by Jayanthi N (Captain) &amp; Sayan Dutta (Vice Captain)</p>
+
+            <div class="emblem-card__quick-list">
+              <button type="button" class="quick-jump-btn" data-jump-portal="team-members">
+                <span>01 &middot; Team Members</span>
+                <span aria-hidden="true">&rarr;</span>
+              </button>
+              <button type="button" class="quick-jump-btn" data-jump-portal="team-motto">
+                <span>02 &middot; Team's Motto</span>
+                <span aria-hidden="true">&rarr;</span>
+              </button>
+              <button type="button" class="quick-jump-btn" data-jump-portal="team-vision">
+                <span>03 &middot; Team's Vision</span>
+                <span aria-hidden="true">&rarr;</span>
+              </button>
+              <button type="button" class="quick-jump-btn" data-jump-portal="team-mission">
+                <span>04 &middot; Team's Mission</span>
+                <span aria-hidden="true">&rarr;</span>
+              </button>
+              <button type="button" class="quick-jump-btn" data-jump-portal="team-mindset">
+                <span>05 &middot; Team's Mindset</span>
+                <span aria-hidden="true">&rarr;</span>
+              </button>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Interactive Portal Hub -->
+    <section class="portal-hub" id="portal-hub" aria-labelledby="portal-hub-heading">
+      <div class="container">
+        <div class="portal-hub__top reveal">
+          <div>
+            <p class="section-kicker">Interactive Directory</p>
+            <h2 class="section-title" id="portal-hub-heading">INVICTUS Portals</h2>
+          </div>
+
+          <div class="view-mode-switch" role="group" aria-label="Portal display mode">
+            <button type="button" class="view-mode-btn is-active" id="mode-all-btn" data-view-mode="all">All Portals</button>
+            <button type="button" class="view-mode-btn" id="mode-focus-btn" data-view-mode="focus">Focus Portal</button>
+          </div>
+        </div>
+
+        <div class="portal-hub__grid" id="portal-hub-cards" role="tablist" aria-label="Select an INVICTUS portal">
+          <!-- Populated cleanly via scripts/portals.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Dedicated Portal Sections -->
+    <div class="container portals-wrapper" id="portals-wrapper">
+      <!-- Portal 1: Team Members -->
+      <section class="portal-section reveal" id="team-members" data-portal-id="team-members" aria-labelledby="heading-team-members">
+        <div class="portal-header">
+          <div class="portal-header__title-group">
+            <span class="portal-badge-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path>
+                <circle cx="9" cy="7" r="4"></circle>
+                <path d="M22 21v-2a4 4 0 0 0-3-3.87"></path>
+                <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+              </svg>
+            </span>
+            <div>
+              <p class="portal-subtitle">Portal 01 &middot; Squad Roster</p>
+              <h2 class="portal-heading" id="heading-team-members">Team Member</h2>
+            </div>
+          </div>
+
+          <div class="portal-controls" role="group" aria-label="Filter team members">
+            <button type="button" class="filter-pill is-active" data-member-filter="all">All (8)</button>
+            <button type="button" class="filter-pill" data-member-filter="leadership">Leadership (2)</button>
+            <button type="button" class="filter-pill" data-member-filter="core">Members (6)</button>
+          </div>
+        </div>
+
+        <ol class="member-list" id="member-list">
+          <!-- Populated in exact numbered order via scripts/portals.js -->
+        </ol>
+
+        <div class="portal-footer-nav">
+          <span class="portal-card__meta" id="member-count-status">Showing all 8 INVICTUS members</span>
+          <button type="button" class="btn btn--ghost" data-jump-portal="team-motto">
+            Next: Team's Motto &rarr;
+          </button>
+        </div>
+      </section>
+
+      <!-- Portal 2: Team's Motto -->
+      <section class="portal-section reveal" id="team-motto" data-portal-id="team-motto" aria-labelledby="heading-team-motto">
+        <div class="portal-header">
+          <div class="portal-header__title-group">
+            <span class="portal-badge-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"></path>
+              </svg>
+            </span>
+            <div>
+              <p class="portal-subtitle">Portal 02 &middot; Core Identity</p>
+              <h2 class="portal-heading" id="heading-team-motto">Team's Motto</h2>
+            </div>
+          </div>
+        </div>
+
+        <div class="motto-stage">
+          <div class="motto-quote-mark" aria-hidden="true">&ldquo;</div>
+          <p class="motto-text" id="motto-text">&ldquo;Too Strong to Break&rdquo;</p>
+          <p class="motto-sub">
+            The defining banner of INVICTUS — reflecting resilience under pressure, unity in purpose, and unshakable team spirit.
+          </p>
+          <button type="button" class="btn btn--primary" id="copy-motto-btn">
+            Copy Motto
+          </button>
+        </div>
+
+        <div class="portal-footer-nav">
+          <button type="button" class="btn btn--ghost" data-jump-portal="team-members">
+            &larr; Previous: Team Members
+          </button>
+          <button type="button" class="btn btn--ghost" data-jump-portal="team-vision">
+            Next: Team's Vision &rarr;
+          </button>
+        </div>
+      </section>
+
+      <!-- Portal 3: Team's Vision -->
+      <section class="portal-section reveal" id="team-vision" data-portal-id="team-vision" aria-labelledby="heading-team-vision">
+        <div class="portal-header">
+          <div class="portal-header__title-group">
+            <span class="portal-badge-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"></path>
+                <circle cx="12" cy="12" r="3"></circle>
+              </svg>
+            </span>
+            <div>
+              <p class="portal-subtitle">Portal 03 &middot; Future Direction</p>
+              <h2 class="portal-heading" id="heading-team-vision">Team's Vision</h2>
+            </div>
+          </div>
+        </div>
+
+        <div class="prose-card">
+          <p class="prose-card__text" id="vision-text"></p>
+          <div class="pillar-tags" aria-label="Vision highlights">
+            <span class="pillar-tag">Confident</span>
+            <span class="pillar-tag">Skilled</span>
+            <span class="pillar-tag">Disciplined</span>
+            <span class="pillar-tag">Future-Ready</span>
+          </div>
+        </div>
+
+        <div class="portal-footer-nav">
+          <button type="button" class="btn btn--ghost" data-jump-portal="team-motto">
+            &larr; Previous: Team's Motto
+          </button>
+          <button type="button" class="btn btn--ghost" data-jump-portal="team-mission">
+            Next: Team's Mission &rarr;
+          </button>
+        </div>
+      </section>
+
+      <!-- Portal 4: Team's Mission -->
+      <section class="portal-section reveal" id="team-mission" data-portal-id="team-mission" aria-labelledby="heading-team-mission">
+        <div class="portal-header">
+          <div class="portal-header__title-group">
+            <span class="portal-badge-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10"></circle>
+                <circle cx="12" cy="12" r="6"></circle>
+                <circle cx="12" cy="12" r="2"></circle>
+              </svg>
+            </span>
+            <div>
+              <p class="portal-subtitle">Portal 04 &middot; Action Plan</p>
+              <h2 class="portal-heading" id="heading-team-mission">Team's Mission</h2>
+            </div>
+          </div>
+
+          <span class="portal-card__meta" id="mission-progress-label">Click any goal to highlight focus</span>
+        </div>
+
+        <ol class="mission-list" id="mission-list">
+          <!-- Populated one point below another via scripts/portals.js -->
+        </ol>
+
+        <div class="portal-footer-nav">
+          <button type="button" class="btn btn--ghost" data-jump-portal="team-vision">
+            &larr; Previous: Team's Vision
+          </button>
+          <button type="button" class="btn btn--ghost" data-jump-portal="team-mindset">
+            Next: Team's Mindset &rarr;
+          </button>
+        </div>
+      </section>
+
+      <!-- Portal 5: Team's Mindset -->
+      <section class="portal-section reveal" id="team-mindset" data-portal-id="team-mindset" aria-labelledby="heading-team-mindset">
+        <div class="portal-header">
+          <div class="portal-header__title-group">
+            <span class="portal-badge-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2a7 7 0 0 1 7 7c0 2.38-1.19 4.47-3 5.74V17a2 2 0 0 1-2 2h-4a2 2 0 0 1-2-2v-2.26C6.19 13.47 5 11.38 5 9a7 7 0 0 1 7-7Z"></path>
+                <path d="M9 22h6"></path>
+              </svg>
+            </span>
+            <div>
+              <p class="portal-subtitle">Portal 05 &middot; Winning Philosophy</p>
+              <h2 class="portal-heading" id="heading-team-mindset">Team's Mindset</h2>
+            </div>
+          </div>
+        </div>
+
+        <div class="prose-card">
+          <p class="prose-card__text" id="mindset-text"></p>
+          <div class="pillar-tags" aria-label="Mindset values">
+            <span class="pillar-tag">Growth Together</span>
+            <span class="pillar-tag">Disciplined</span>
+            <span class="pillar-tag">Positive</span>
+            <span class="pillar-tag">Goal-Focused</span>
+          </div>
+        </div>
+
+        <div class="portal-footer-nav">
+          <button type="button" class="btn btn--ghost" data-jump-portal="team-mission">
+            &larr; Previous: Team's Mission
+          </button>
+          <button type="button" class="btn btn--ghost" data-jump-portal="team-members">
+            Back to Portal 01: Team Members &uarr;
+          </button>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <a href="#home" class="brand" aria-label="INVICTUS Top">
+            <img src="assets/invictus-logo.jpg" alt="INVICTUS Official Logo" class="brand__logo" width="38" height="38" />
+            <span class="brand__text">
+              <span class="brand__name">INVICTUS</span>
+              <span class="brand__tagline">Too Strong to Break</span>
+            </span>
+          </a>
+          <p class="footer__desc">
+            A unified team of confident, disciplined, and supportive individuals growing together through communication excellence and shared purpose.
+          </p>
+        </div>
+
+        <div>
+          <h3 class="footer__heading">Portals</h3>
+          <ul class="footer__list">
+            <li><a href="#team-members" class="footer__link" data-portal-link="team-members">Team Members</a></li>
+            <li><a href="#team-motto" class="footer__link" data-portal-link="team-motto">Team's Motto</a></li>
+            <li><a href="#team-vision" class="footer__link" data-portal-link="team-vision">Team's Vision</a></li>
+            <li><a href="#team-mission" class="footer__link" data-portal-link="team-mission">Team's Mission</a></li>
+            <li><a href="#team-mindset" class="footer__link" data-portal-link="team-mindset">Team's Mindset</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer__heading">Leadership &amp; Actions</h3>
+          <ul class="footer__list">
+            <li><span class="footer__link">Captain: Jayanthi N</span></li>
+            <li><span class="footer__link">Vice Captain: Sayan Dutta</span></li>
+            <li><button type="button" class="footer__link" id="footer-focus-btn">Toggle Focus Portal View</button></li>
+            <li><button type="button" class="footer__link" id="footer-top-btn">Return to Top &uarr;</button></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <span>&copy; <span id="current-year"></span> Team INVICTUS. All rights reserved.</span>
+        <span>Motto: &ldquo;Too Strong to Break&rdquo;</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button type="button" class="back-to-top" id="back-to-top" aria-label="Scroll back to top" title="Back to top">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M18 15l-6-6-6 6"></path>
+    </svg>
+  </button>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <!-- Scripts -->
+  <script src="scripts/data.js" defer></script>
+  <script src="scripts/portals.js" defer></script>
+  <script src="scripts/navigation.js" defer></script>
+  <script src="scripts/animations.js" defer></script>
+  <script src="scripts/main.js" defer></script>
+</body>
+</html>
